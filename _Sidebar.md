@@ -1,12 +1,18 @@
-## 📘 Techfolio Wiki
+## 📘 TechFolio Wiki
 
-- [🏠 Inicio](Home)
-- [🌐 Bilingüismo y Contenidos](Bilingüismo-y-Contenidos)
-- [🧩 Estructura de Datos](Estructura-de-Datos)
-- [📦 API y DTOs](API-y-DTOs)
-- [⚙️ Consultas Eficientes desde el Backend](Consultas-Eficientes-desde-el-Backend)
-- [🎯 Mejores Prácticas](Mejores-Prácticas)
-- [❓ FAQ](FAQ)
+- [🏠 Inicio](Home.md)
+
+### 📌 Guías Técnicas
+
+- [🖼️ Optimización de Imágenes](optimizacion-imagenes.md)
+- [🌐 Diseño Multilingüe](diseno-modelos-multilingues.md)
+- [🧩 Estructura de Datos](estructura-de-datos.md)
+- [📦 API y DTOs](api-y-dtos.md)
+- [⚙️ Consultas Eficientes desde el Backend](consultas-eficientes-backend.md)
+- [📊 Uso de Índices en MongoDB](uso-de-indices-mongodb.md)
+- [🔎 Optimización de Consultas en MongoDB](optimizacion-consultas-mongodb.md)
+- [🎯 Mejores Prácticas](mejores-practicas.md)
+- [❓ Preguntas Frecuentes (FAQ)](faq.md)
 
 ---
 
