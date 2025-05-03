@@ -38,5 +38,11 @@ Este proyecto fue desarrollado de forma autónoma con el propósito de consolida
 
 ## 📫 Contacto
 
-Si deseas más información o quieres discutir alguna colaboración, no dudes en [contactarme](#).
+Puedes comunicarte conmigo a través de los siguientes canales:
 
+- ✉️ **Correo**: [kamedinal16@outlook.com](mailto:kamedinal16@outlook.com)
+- 💼 **LinkedIn**: [linkedin.com/in/krlozmedina](https://linkedin.com/in/krlozmedina)
+- 🌐 **Portafolio**: [krlozmedina.dev](https://krlozmedina.dev)
+- 🐙 **GitHub**: [github.com/KrlozMedina](https://github.com/KrlozMedina)
+- 📱 **WhatsApp**: [3504312615](https://wa.me/3504312615)
+- 📅 **Agenda una reunión**: [calendly.com/krlozmedina](https://calendly.com/krlozmedina)
