@@ -22,10 +22,8 @@ Esta wiki sirve como guía técnica para el desarrollo, mantenimiento y escalabi
 
 ## 🔗 Recursos Externos
 
-- [Repositorio en GitHub](https://github.com/TU_USUARIO/TU_REPOSITORIO)
 - [Documentación de MongoDB](https://www.mongodb.com/docs/)
 - [Documentación de Zod](https://zod.dev/)
-- [Documentación de NestJS](https://docs.nestjs.com/)
 - [Documentación de Next.js](https://nextjs.org/)
 
 ---
