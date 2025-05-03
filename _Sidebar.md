@@ -4,7 +4,7 @@
 - [🌐 Bilingüismo y Contenidos](Bilingüismo-y-Contenidos)
 - [🧩 Estructura de Datos](Estructura-de-Datos)
 - [📦 API y DTOs](API-y-DTOs)
-- [⚙️ Backend: Consultas Eficientes](Consultas-Eficientes)
+- [⚙️ Consultas Eficientes desde el Backend](Consultas Eficientes desde el Backend)
 - [🎯 Mejores Prácticas](Mejores-Prácticas)
 - [❓ FAQ](FAQ)
 
