@@ -1,4 +1,4 @@
-# Optimización de Consultas en MongoDB para Aplicaciones Multilingües: Buenas Prácticas y Uso de Índices
+# Optimización de Consultas en MongoDB para Aplicaciones Multilingües
 
 Realizar consultas eficientes en una base de datos, especialmente en MongoDB, es crucial para mejorar el rendimiento de tu aplicación, particularmente cuando manejas grandes cantidades de datos o consultas complejas. Actualmente, almacenar todos los datos en el frontend para aplicar filtros no es una solución eficiente y puede provocar una sobrecarga tanto en el cliente como en la red. En lugar de eso, debes mover la lógica de filtrado y paginación al backend, donde las consultas se pueden optimizar para que solo se devuelvan los datos necesarios.
 
