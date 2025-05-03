@@ -72,9 +72,9 @@ db.projects.createIndex({ "title.es": "text", "description.es": "text" });
 
 **🔹 ¿Cómo me puedo comunicar con el desarrollador?**
 
-- ✉️ **Correo**: kamedinal16@outlook.com
-- 💼 **LinkedIn**: linkedin.com/in/krlozmedina
-- 🌐 **Portafolio**: krlozmedina.dev
-- 🐙 **GitHub**: github.com/KrlozMedina
-- 📱 **WhatsApp**: +57 3504312615
-- 📅 **Agenda una reunión**: calendly.com/krlozmedina
+- ✉️ **Correo**: [kamedinal16@outlook.com](mailto:kamedinal16@outlook.com)
+- 💼 **LinkedIn**: [linkedin.com/in/krlozmedina](https://linkedin.com/in/krlozmedina)
+- 🌐 **Portafolio**: [krlozmedina.dev](https://krlozmedina.dev)
+- 🐙 **GitHub**: [github.com/KrlozMedina](https://github.com/KrlozMedina)
+- 📱 **WhatsApp**: [3504312615](https://wa.me/3504312615)
+- 📅 **Agenda una reunión**: [calendly.com/krlozmedina](https://calendly.com/krlozmedina)
