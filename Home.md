@@ -1,43 +1,42 @@
-# 📚 Optimización de Consultas en MongoDB para Aplicaciones Multilingües
+# 🌟 Techfolio: Documentación del Proyecto
 
-Bienvenido a la wiki del proyecto. Aquí encontrarás las mejores prácticas, estructuras recomendadas y técnicas para mejorar el rendimiento de tus consultas en MongoDB, especialmente en aplicaciones que manejan contenido en varios idiomas.
-
----
-
-## 📌 Objetivo de esta Wiki
-
-Esta documentación tiene como objetivo ayudarte a:
-
-- Diseñar estructuras de datos eficientes para aplicaciones multilingües.
-- Optimizar el rendimiento de las consultas usando índices.
-- Tomar decisiones informadas sobre dónde aplicar filtros: backend o frontend.
-- Comprender el uso correcto de índices de texto y compuestos.
+Bienvenido a la wiki de **Techfolio**, un proyecto desarrollado de forma autónoma con el objetivo de crear una plataforma para mostrar mi vida académica y profesional, mis proyectos, blogs, y permitir la comunicación directa para presentar mis servicios.
 
 ---
 
-## 📂 Contenido
+## 📚 Secciones Principales
 
 - [Optimización de Consultas en MongoDB para Aplicaciones Multilingües](Optimización-de-Consultas-en-MongoDB-para-Aplicaciones-Multilingües)
 - [Uso de Índices en MongoDB](Uso-de-Índices-en-MongoDB)
 - [Diseño de Modelos Multilingües](Diseño-de-Modelos-Multilingües)
 - [Consultas Eficientes desde el Backend](Consultas-Eficientes-desde-el-Backend)
-- [Preguntas Frecuentes](FAQ)
+- [Preguntas Frecuentes (FAQ)](FAQ)
 
 ---
 
-## 🔗 Recursos Relacionados
+## 🎯 Objetivo de la Wiki
 
-- [Repositorio del proyecto](https://github.com/TU_USUARIO/TU_REPOSITORIO)
-- [Documentación Oficial de MongoDB](https://www.mongodb.com/docs/)
-- [Zod (validación de datos)](https://zod.dev/)
-- [NestJS](https://docs.nestjs.com/)
-- [Next.js](https://nextjs.org/)
+Esta wiki sirve como guía técnica para el desarrollo, mantenimiento y escalabilidad del proyecto **Techfolio**. Se documentan las decisiones de diseño, arquitectura de la aplicación, las mejores prácticas de desarrollo, el manejo de bases de datos y el enfoque multilingüe, entre otros.
 
 ---
 
-## 🧠 Autores y Colaboradores
+## 🔗 Recursos Externos
 
-Este proyecto fue desarrollado como parte del bootcamp de desarrollo Full Stack. ¡Gracias a todos los que aportaron ideas, soluciones y documentación!
+- [Repositorio en GitHub](https://github.com/TU_USUARIO/TU_REPOSITORIO)
+- [Documentación de MongoDB](https://www.mongodb.com/docs/)
+- [Documentación de Zod](https://zod.dev/)
+- [Documentación de NestJS](https://docs.nestjs.com/)
+- [Documentación de Next.js](https://nextjs.org/)
 
 ---
+
+## 🧑‍💻 Créditos
+
+Este proyecto fue desarrollado de forma autónoma con el propósito de consolidar una plataforma personal para exhibir mi carrera profesional, proyectos académicos, y permitir la interacción directa para ofrecer mis servicios.
+
+---
+
+## 📫 Contacto
+
+Si deseas más información o quieres discutir alguna colaboración, no dudes en [contactarme](#).
 
