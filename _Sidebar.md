@@ -14,4 +14,4 @@
 
 - [🔗 Repositorio Principal](https://github.com/KrlozMedina/Techfolio)
 - [🧪 Issues](https://github.com/KrlozMedina/Techfolio/issues)
-- [🚀 Roadmap](Roadmap)
+- [🚀 Roadmap](https://github.com/KrlozMedina/Techfolio/projects)
