@@ -4,12 +4,13 @@ Bienvenido a la wiki de **Techfolio**, un proyecto desarrollado de forma autóno
 
 ---
 
-## 📚 Secciones Principales
+## 📌 Temas Relevantes
 
 - [Optimización de Consultas en MongoDB para Aplicaciones Multilingües](Optimización-de-Consultas-en-MongoDB-para-Aplicaciones-Multilingües)
 - [Uso de Índices en MongoDB](Uso-de-Índices-en-MongoDB)
 - [Diseño de Modelos Multilingües](Diseño-de-Modelos-Multilingües)
 - [Consultas Eficientes desde el Backend](Consultas-Eficientes-desde-el-Backend)
+- [Optimización de Imágenes y Uso de Blur](optimizacion-imagenes.md)
 - [Preguntas Frecuentes (FAQ)](FAQ)
 
 ---
