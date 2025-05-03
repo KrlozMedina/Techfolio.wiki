@@ -4,7 +4,7 @@ Esta wiki está diseñada para ayudarte a entender cómo está construido el pro
 
 ## 📂 Contenido
 
-- [Optimización de Consultas en MongoDB para Aplicaciones Multilingües](Optimización de Consultas en MongoDB para Aplicaciones Multilingües: Buenas Prácticas y Uso de Índices)
+- [Optimización de Consultas en MongoDB para Aplicaciones Multilingües](OOptimización-de-Consultas-en-MongoDB-para-Aplicaciones-Multilingües)
 - [Configuración del Proyecto](Configuración-del-Proyecto)
 - [Estructura de Datos y DTOs](Estructura-de-Datos)
 - [Buenas Prácticas de Desarrollo](Buenas-Prácticas)
