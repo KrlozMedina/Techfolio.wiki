@@ -30,6 +30,15 @@ Esta wiki documenta las distintas expresiones del avatar utilizado en la interfa
 | **Acceso denegado**                 | `403`       | Brazos cruzados, cara seria                                  | Fondo oscuro sutil, cejas firmes                                   |
 | **Sesión expirada**                 | —           | Cabeza agachada y cronómetro roto en mano                    | Apariencia triste, hombros caídos                                 |
 | **Confirmación de eliminación**     | —           | Serio, a punto de presionar un botón rojo                    | Expresión de decisión                                              |
+| - | - | - | - |
+| Formulario incompleto | — | formInvalid | Avatar confundido revisando un papel |
+Error de validación (422) | 422 | validationError | Avatar con lupa mirando un formulario
+Demasiadas peticiones (429) | 429 | tooManyRequests | Mareado con papeles volando
+Usuario no autenticado (401) | 401 | unauthorized | Avatar tocando una puerta cerrada
+Carga exitosa parcial | — | partialSuccess | Media sonrisa, caja abierta con cosas dentro
+
+
+
 
 ---
 
