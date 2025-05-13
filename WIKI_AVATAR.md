@@ -18,27 +18,23 @@ Esta wiki documenta las distintas expresiones del avatar utilizado en la interfa
 
 ## 🧾 Tabla de Reacciones del Avatar
 
-| Situación                             | Código HTTP | Reacción esperada del avatar                                | Descripción visual                                                 |
-|--------------------------------------|-------------|--------------------------------------------------------------|--------------------------------------------------------------------|
-| **Error general del sistema**        | —           | Confundido, tropezando                                       | Chispas volando, expresión de susto                               |
-| **Error del servidor**              | `500`       | Frustrado, con un cable suelto en la mano                    | Electricidad, cejas fruncidas                                      |
-| **Página no encontrada**            | `404`       | Buscando con una lupa                                        | Cara de duda, inclinación hacia adelante                           |
-| **Sin conexión a Internet**         | —           | Tocando una antena rota, desesperado                         | Fondo de estática, buscando señal con una mano al aire             |
-| **Filtros sin resultados**          | —           | Mostrando una bandeja vacía y encogido de hombros            | Expresión de resignación                                           |
-| **Guardado exitoso de datos**       | `200`       | Sonriente, con el pulgar arriba                              | Fondo luminoso, chispa de alegría                                 |
-| **Cargando datos**                  | —           | Gira con engranajes detrás suyo                              | Movimiento circular simulado, con mirada enfocada                  |
-| **Acceso denegado**                 | `403`       | Brazos cruzados, cara seria                                  | Fondo oscuro sutil, cejas firmes                                   |
-| **Sesión expirada**                 | —           | Cabeza agachada y cronómetro roto en mano                    | Apariencia triste, hombros caídos                                 |
-| **Confirmación de eliminación**     | —           | Serio, a punto de presionar un botón rojo                    | Expresión de decisión                                              |
-| - | - | - | - |
-| Formulario incompleto | — | formInvalid | Avatar confundido revisando un papel |
-Error de validación (422) | 422 | validationError | Avatar con lupa mirando un formulario
-Demasiadas peticiones (429) | 429 | tooManyRequests | Mareado con papeles volando
-Usuario no autenticado (401) | 401 | unauthorized | Avatar tocando una puerta cerrada
-Carga exitosa parcial | — | partialSuccess | Media sonrisa, caja abierta con cosas dentro
-
-
-
+Situación | Código HTTP | Reacción esperada del avatar | Descripción visual | Creado |
+-- | -- | -- | -- | -- |
+Error general del sistema | — | Confundido, tropezando | Chispas volando, expresión de susto | x |
+Error del servidor | 500 | Frustrado, con un cable suelto en la mano | Electricidad, cejas fruncidas | x |
+Página no encontrada | 404 | Buscando con una lupa | Cara de duda, inclinado hacia adelante | x |
+Sin conexión a Internet | — | Tocando una antena rota, desesperado | Fondo de estática, buscando señal con una mano al aire | |
+Filtros sin resultados | — | Mostrando una bandeja vacía y encogiéndose de hombros | Expresión de resignación | x |
+Guardado exitoso de datos | 200 | Sonriente, con el pulgar arriba | Fondo luminoso, chispa de alegría | |
+Cargando datos | — | Girando con engranajes detrás suyo | Movimiento circular simulado, mirada enfocada | x |
+Acceso denegado | 403 | Brazos cruzados, cara seria | Fondo oscuro sutil, cejas firmes | |
+Sesión expirada | — | Cabeza agachada, cronómetro roto en mano | Apariencia triste, hombros caídos | |
+Confirmación de eliminación | — | Serio, a punto de presionar un botón rojo | Expresión de decisión | |
+Formulario incompleto | — | Confundido, revisando un papel | Documento con tachaduras, cejas levantadas | |
+Error de validación | 422 | Revisando con lupa un formulario | Lupa sobre un formulario, cara crítica | |
+Demasiadas peticiones | 429 | Mareado con papeles volando | Papeles desordenados a su alrededor, ojos girando | |
+Usuario no autenticado | 401 | Tocando una puerta cerrada | Fondo con una puerta cerrada, cara confundida | x |
+Carga exitosa parcial | — | Media sonrisa, caja medio llena | Caja abierta con objetos dentro, expresión mixta | |
 
 ---
 
@@ -84,7 +80,10 @@ Carga exitosa parcial | — | partialSuccess | Media sonrisa, caja abierta con c
 
 | Nombre de la imagen | Imagen |
 |---------------------|--------|
-| Error del servidor | <img src="https://github.com/user-attachments/assets/2bd236d9-9dab-41d5-8304-14c28813ddc7" alt="Avatar base" width="300"/> |
-| Error general del sistema | <img src="https://github.com/user-attachments/assets/736454c7-2396-45ed-8328-493076ff3c60" alt="Avatar base" width="300"/> |
-| Página no encontrada | <img src="https://github.com/user-attachments/assets/7df69d26-9549-492e-9a6e-61cad96d3f6c" alt="Avatar base" width="300"/> |
+| Error del servidor | <img src="https://github.com/user-attachments/assets/2bd236d9-9dab-41d5-8304-14c28813ddc7" alt="Avatar - Error del servidor" width="300"/> |
+| Error general del sistema | <img src="https://github.com/user-attachments/assets/736454c7-2396-45ed-8328-493076ff3c60" alt="Avatar - Error general del sistema" width="300"/> |
+| Página no encontrada | <img src="https://github.com/user-attachments/assets/7df69d26-9549-492e-9a6e-61cad96d3f6c" alt="Avatar - Pagina no encontrada" width="300"/> |
+| Cargando datos | <img src="https://github.com/user-attachments/assets/d4386b07-af53-4b6d-a5b7-310cd582fa7b" alt="Avatar - Cargando datos" width="300"/> |
+| Filtros sin resultados | <img src="https://github.com/user-attachments/assets/0bf3869d-8955-4ab0-8d47-b6770d58d250" alt="Avatar - Filtros sin resultados" width="300"/> |
+| Usuario no autenticado | <img src="https://github.com/user-attachments/assets/20511396-3c47-405a-b7ff-ab13bc7e2e3e" alt="Avatar - Usuario no autenticado" width="300"/> |
 
