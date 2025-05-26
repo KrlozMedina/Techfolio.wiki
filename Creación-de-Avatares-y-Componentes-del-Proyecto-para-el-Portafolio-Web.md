@@ -203,63 +203,60 @@ Ensure the animation reflects fluidity in the character’s movement, while keep
 
 ## Tabla 1: Avatares a Crear para las Páginas
 
-| **Página** | **Descripción** | **Avatar Sugerido** | **Imagen del Avatar** |
-|---|---|---|---|
-| **app/api/v1/auth** | API para autenticación. | Avatar amigable, mostrando un candado o una contraseña. |
-| **app/blog** | Página de blog para artículos y reflexiones. | Avatar pensativo, con una pluma o libro. |
-| **app/clients** | Información sobre los clientes con los que has trabajado. | Avatar profesional, con varios clientes o en señal de colaboración. |
-| **app/contact** | Página de contacto.| Avatar accesible, sosteniendo un teléfono o burbuja de chat. |
-| **app/contact-me** | Variante más directa de contacto. | Avatar con una sonrisa amplia, mostrando disposición amigable. |
-| **app/dashboard** | Página de administración. | Avatar organizado, con gráficos o herramientas de gestión. |
-| **app/dashboard/projects/sections** | Página para gestionar proyectos o secciones. | Avatar enfocado, con herramientas de trabajo. |
-| **app/gallery** | Página para mostrar imágenes o arte visual. | Avatar creativo, posiblemente observando o analizando una obra. |
-| **app/login** | Página de inicio de sesión.    | Avatar neutral, con candado o formulario de login.  |
-| **app/profile/about-me** | Página sobre tu historia personal y profesional. | Avatar relajado, con expresión amigable.    |
-| **app/profile/achievements**    | Página de logros o premios.    | Avatar orgulloso, sosteniendo un trofeo o medalla. |
-| **app/profile/certifications**  | Página de certificaciones académicas o laborales. | Avatar serio, con un diploma o certificado.|
-| **app/profile/education**  | Página de tu formación académica.   | Avatar reflexivo, con libros o gafas, mostrando enfoque.|
-| **app/profile/experience** | Página de tu experiencia profesional.  | Avatar profesional, con expresión confiada y documentos de trabajo.  |
-| **app/profile/skills**  | Página sobre tus habilidades.   | Avatar activo, trabajando con herramientas de programación o diseño.  |
-| **app/projects/case-studies**   | Página con casos de estudio de proyectos importantes. | Avatar investigativo, con gráficos o informes, mostrando curiosidad. |
-| **app/projects/services**  | Página que describe los servicios que ofreces.| Avatar profesional, apuntando a una presentación o gráfico de servicios.  |
-| **app/projects/testimonials**   | Página con testimonios de clientes.   | Avatar acogedor, con una carta de recomendación o un gesto de apoyo. |
-| **app/resources**  | Página con recursos que compartes (artículos, guías, herramientas). | Avatar generoso, con materiales educativos, mostrando una actitud de compartir.    |
-| **app/resume**| Página de currículum. | Avatar formal, con un CV o documento profesional en las manos.  |
-| **app/unauthorized**    | Página cuando se intenta acceder a contenido no permitido.| Avatar serio, con señal de advertencia o bloqueo.  |
-| **app/testimonials/video** | Video-reseñas de clientes.| Avatar dinámico, con cámara o micrófono, mostrando accesibilidad.    |
-| **app/playground** | Espacio interactivo para probar componentes, demos, APIs. | Avatar curioso, con herramientas de prueba, mostrando interés en la interacción.    |
-| **app/stats**  | Página con estadísticas sobre proyectos, líneas de código, tecnologías.| Avatar analítico, con gráficos o pizarra mostrando estadísticas.|
-| **app/faq**| Página de preguntas frecuentes. | Avatar útil, con burbuja de "ayuda" o gesto de resolver dudas.  |
-| **app/store or app/shop**  | Página para vender productos como plantillas, cursos, recursos.| Avatar emprendedor, con productos en las manos, como plantillas o libros. |
-| **app/labs**  | Página de experimentos y proyectos en progreso.   | Avatar experimental, con expresión curiosa o concepto en desarrollo. |
-
----
+| **Página** | **Descripción** | **Avatar** | **Situación** | **Íconos** | **Distribución** | **Imagen del Avatar** |
+|---|---|---|---|---|---|---|
+| **/blog** | Página de blog para artículos y reflexiones | Pensativo, con una pluma o libro | Escribiendo o reflexionando | Pluma, libro, burbuja de pensamiento | Libro en mano, burbuja sobre la cabeza | <img src="https://github.com/user-attachments/assets/3818f273-e9a2-43bd-9d6d-3a2e840f616e" alt="Avatar Blog" width="300"/> |
+| **/clients** | Información sobre los clientes con los que has trabajado | Profesional, con varios clientes o en colaboración | Dando la mano o en reunión | Iconos de usuarios, engranajes de cooperación | Hombros con logos, fondo con siluetas | <img src="https://github.com/user-attachments/assets/440da03f-640e-4b1e-abd0-1ff2a24d5f37" alt="Avatar Clients" width="300"/> |
+| **/contact** | Página de contacto | Accesible, con teléfono o burbuja de chat | Comunicándose | Teléfono, mensaje, antenas | Antena en la cabeza, mano con teléfono | <img src="https://github.com/user-attachments/assets/128e6e14-538f-4ee9-bab7-1222442a2466" alt="Avatar Contact" width="300"/> |
+| **/dashboard** | Página de administración | Organizado, con gráficos o herramientas | Revisando tablero | Gráficas, checklist, iconos de tareas | Fondo con gráficos, pecho con checklist | <img src="https://github.com/user-attachments/assets/55a57bb3-2ff4-485f-8c86-f526afc2cd33" alt="Avatar Dashboard" width="300"/> |
+| **/dashboard/projects** | Gestión de proyectos | Enfocado, con herramientas de trabajo | Trabajando en proyectos | Llave inglesa, código, tabla | Herramienta en mano, brazo con líneas de código | <img src="https://github.com/user-attachments/assets/b23c641d-1ce2-4aa0-b2b0-54eb112196b5" alt="Avatar Dashboard Projects" width="300"/> |
+| **/gallery** | Muestra de imágenes | Creativo, observando una obra | Evaluando o mostrando arte | Marco, pincel, íconos de imagen | Pincel en mano, ojos brillando | <img src="https://github.com/user-attachments/assets/bbdcef2d-9803-496a-bcf2-1c7c5146a51e" width="300"/> |
+| **/login** | Inicio de sesión | Neutral, con candado o formulario | Esperando autenticación | Formulario, ícono de clave | Pecho con símbolo de formulario | <img src="https://github.com/user-attachments/assets/8a1ac1d7-2a33-4f6b-abb3-eb6ee4177a03" alt="Avatar Login" width="300"/> |
+| **/profile** | | | | | | <img src="" alt="Avatar Profile" width="300"/> |
+| **/profile/about-me** | Historia personal y profesional | Relajado, expresión amigable | Relatando su historia | Diario, ícono de usuario | Diario en brazo, fondo tenue | <img src="https://github.com/user-attachments/assets/10b49d04-d990-4ec5-a500-40f23f683c1b" alt="Avatar Profile AboutMe" width="300"/> |
+| **/profile/achievements** | Logros y premios | Orgulloso, con trofeo o medalla | Mostrando trofeos | Medalla, trofeo, estrella | Pecho con estrella, mano con trofeo | <img src="https://github.com/user-attachments/assets/efcfb147-0d1c-4660-ae3c-6ec30b1d6f3c" alt="Avatar Profile Achievements" width="300"/> |
+| **/profile/certifications**  | Certificaciones laborales | Serio, con diploma | Mostrando certificado | Diploma, sello oficial | Diploma en brazo, pecho con insignia | <img src="https://github.com/user-attachments/assets/be984260-64af-4a53-b5bf-f7de15c8de9a" alt="Avatar Profile Certifications" width="300"/> |
+| **/profile/education**  | Formación académica | Reflexivo, con libros o gafas | Estudiando o leyendo | Gafas, libro, tablero | abeza con gafas, libro en mano | <img src="https://github.com/user-attachments/assets/aabe9226-ba8d-4ffe-9edb-3a4e0bcbd59a" alt="Avatar Profile Education" width="300"/> |
+| **/profile/experience** | Experiencia profesional | Profesional, con documentos | En ambiente de oficina | Hoja de vida, carpetas, reloj | Mano con carpeta, fondo de oficina | <img src="" alt="Avatar Profile Experience" width="300"/> |
+| **/profile/skills**  | Habilidades | Con herramientas o cerebro iluminado | Activado o mostrando capacidades | Cerebro, engranajes, martillo | Cabeza iluminada, herramientas en brazos | <img src="" alt="Avatar Profile Skills" width="300"/> |
+| **/projects** | | | | | | <img src="" alt="Avatar Projects" width="300"/> |
+| **/projects/case-studies** | Casos de estudio | Con lupa revisando documentos | Investigando proyectos | Lupa, papeles, foco | Mano con lupa, papeles volando | <img src="" alt="Avatar Projects Case Studies" width="300"/> |
+| **/projects/services**  | Servicios ofrecidos | Ofreciendo tecnología | Extiende manos ofreciendo apps | Íconos de servicio, nube, chip | Palmas con hologramas | <img src="" alt="Avatar Projects Service" width="300"/> |
+| **/projects/testimonials** | Testimonios de clientes | Escuchando, o con bocadillo de diálogo | Escuchando con atención | Diálogo, carta, micrófono | Bocadillo junto a cabeza, carta en mano | <img src="" alt="Avatar Projects Testimonials" width="300"/> |
+| **/resources**  | Recursos compartidos | Con mochila llena de herramientas | Mostrando herramientas | Mochila, herramientas, libro | Mochila abierta, libros saliendo | <img src="" alt="Avatar Resources" width="300"/> |
+| **/resume**| Currículum | Formal con documento en mano | Presentando su CV | Documento, firma, foto | Documento en mano, expresión profesional | <img src="" alt="Avatar Resume" width="300"/> |
+| **/unauthorized** | Acceso denegado | Serio, con señal de advertencia | Bloqueando acceso | Candado, señal roja | Mano al frente con señal | <img src="" alt="Avatar Unauthorized" width="300"/> |
+| **/playground** | Espacio interactivo | Curioso con prototipos | Jugando o probando demos | Engranajes, circuito, joypad | Circuito en mano, fondo dinámico | <img src="" alt="Avatar Playground" width="300"/> |
+| **/stats**  | Estadísticas del sitio | Analítico con gráfica o pizarra | Mostrando resultados | Gráfica, barras, diagrama | Fondo con estadísticas | <img src="" alt="Avatar Stats" width="300"/> |
+| **/faq**| Preguntas frecuentes | Útil con símbolo de ayuda | Resolviendo dudas | Signo de interrogación, chat | Burbuja con "?", gesto de explicación | <img src="" alt="Avatar FAQ" width="300"/> |
+| **/store**  | Tienda o marketplace | Emprendedor con productos | Mostrando productos | Caja, etiqueta de precio, plantilla | Caja en manos, holograma con plantillas | <img src="" alt="Avatar FAQ" width="300"/> |
+| **/labs**  | Laboratorio de experimentación | Curioso con expresión de prueba | Probando prototipos | Tubo de ensayo, protoboard, chispas | Brazo con chip, fondo tipo laboratorio | <img src="" alt="Avatar Labs" width="300"/> |
 
 ## Tabla 2: Avatares a Crear para Mensajes Comunes del Aplicativo
 
-| **Mensaje/Estado** | **Descripción** | **Avatar Sugerido** | **Imagen del Avatar** |
-|---|---|---|---|
-| **Error 400 (Bad Request)**| Solicitud incorrecta o mal formada. | Avatar confundido, mirando un formulario roto o desorganizado.  |
-| **Error 401 (Unauthorized)**    | Usuario no autorizado para acceder a la página.  | Avatar serio, con un candado o signo de "prohibido".|
-| **Error 403 (Forbidden)**  | Acceso prohibido a la página.   | Avatar de desaprobación, con un brazo levantado en señal de "alto".  |
-| **Error 404 (Not Found)**  | Página no encontrada.| Avatar buscando una página perdida o con una lupa sobre la pantalla.|
-| **Error 500 (Internal Server Error)**| Error inesperado en el servidor.| Avatar preocupado, con expresión de estrés o de estar trabajando en un problema.    |
-| **Error 502 (Bad Gateway)**| Problema de conexión entre servidores.  | Avatar desconectado, con cables rotos o una señal de advertencia.    |
-| **Error 503 (Service Unavailable)**  | El servidor no está disponible temporalmente.| Avatar cansado o descansando, mostrando una señal de mantenimiento.  |
-| **Error de Conexión (Offline)** | Conexión a internet interrumpida.| Avatar con expresión preocupada, mirando una señal de "sin conexión".    |
-| **Timeout (Tiempo de espera)**  | El tiempo de espera se agotó.   | Avatar mirando un reloj o con una expresión de frustración por la espera. |
-| **Contraseña Débil**    | La contraseña ingresada es débil.| Avatar con expresión de desaprobación, mostrando una contraseña rota o débil.|
-| **Campos Vacíos**  | El usuario no ha llenado todos los campos requeridos.| Avatar mirando un formulario vacío, con expresión de sorpresa o desconcierto.  |
-| **Formato Incorrecto**  | El usuario ingresó datos en un formato incorrecto (por ejemplo, un correo electrónico no válido).  | Avatar confundido, con una pantalla mostrando un error de formato.   |
-| **Sesión Expirada**| La sesión del usuario ha expirado.   | Avatar con expresión de "es hora de reiniciar", mirando un reloj de arena o con cara de cansancio.|
-| **Acceso Limitado**| El usuario intenta acceder a una sección restringida. | Avatar con una barrera o una señal de "solo para usuarios autorizados".  |
-| **Formulario Enviado con Éxito**| El formulario se envió correctamente.| Avatar feliz, con pulgar arriba y una expresión positiva.|
-| **Cambios Guardados con Éxito** | Los cambios se guardaron correctamente. | Avatar satisfecho, con una marca de verificación o "hecho".   |
-| **Acción Completada con Éxito** | Acción realizada correctamente. | Avatar con una sonrisa amplia, mostrando un gesto de éxito.  |
-| **Cargando, por favor espere**  | La página está cargando. | Avatar mirando un reloj de espera, con gesto neutral o de espera.|
-| **Nueva Actualización Disponible**   | Nuevas actualizaciones están disponibles.    | Avatar con expresión de sorpresa y emoción, mostrando una notificación de actualización. |
-| **Página en Mantenimiento**| El servicio está en mantenimiento.   | Avatar con expresión disculpándose, sosteniendo un cartel de "en mantenimiento".|
-| **Tienes Nuevos Mensajes** | El usuario tiene nuevos mensajes.    | Avatar feliz o curioso, mostrando una notificación de nuevo mensaje. |
+| **Mensaje/Estado** | **Descripción** | **Avatar** | **Situación** | **Íconos** | **Distribución** | **Imagen del Avatar** |
+|---|---|---|---|---|---|---|
+| **Error 400 (Bad Request)**| Solicitud mal formada | Confundido con formulario roto | Revisando datos | Formulario roto, símbolo de error | Pantalla con error, expresión confundida | <img src="" alt="Avatar Bad Request" width="300"/> |
+| **Error 401 (Unauthorized)** | Usuario no autorizado | Serio con candado o señal de bloqueo | Acceso restringido | Candado, escudo | Mano con señal de alto | <img src="" alt="Avatar Unauthorized" width="300"/> |
+| **Error 403 (Forbidden)**  | Acceso prohibido | Desaprobando, brazo en señal de alto | Prohibición clara | Señal roja, cruz | Gesto de advertencia | <img src="" alt="Avatar Forbiden" width="300"/> |
+| **Error 404 (Not Found)**  | Página no encontrada | Buscando con lupa | Buscando página | Lupa, ruta, mapa | Lupa en mano, mapa difuso | <img src="" alt="Avatar Not Found" width="300"/> |
+| **Error 500 (Internal Server Error)**| Error en el servidor | Preocupado con chispa o pantalla rota | Diagnóstico de emergencia | Pantalla rota, chispa | Cable cortado, pantalla con error | <img src="" alt="Avatar Internal Server Error" width="300"/> |
+| **Error 502 (Bad Gateway)**| Conexión fallida | Desconectado con cables sueltos | Revisando cables | Plug roto, señal de red | Cables en mano, señal sin conexión | <img src="" alt="Avatar Bad Gateway" width="300"/> |
+| **Error 503 (Service Unavailable)** | Servicio no disponible | Descansando, con señal de mantenimiento | Mantenimiento | Herramienta cruzada, letrero | Cartel en mano, sentado | <img src="" alt="Avatar Service Unavailable" width="300"/> |
+| **Error de Conexión (Offline)** | Sin conexión a internet | Preocupado mirando ícono sin red | Sin conexión | Wi-Fi con X, antena | Fondo apagado, sin señal | <img src="" alt="Avatar Offline" width="300"/> |
+| **Timeout (Tiempo de espera)**  | Espera excesiva | Frustrado mirando reloj | Esperando carga | Reloj de arena, reloj digital | Reloj en mano, cara de frustración | <img src="" alt="Avatar Timeout" width="300"/> |
+| **Contraseña Débil** | Seguridad insuficiente | Desaprobando una contraseña rota | Validando contraseña | Clave rota, advertencia | Contraseña en pantalla, cara crítica | <img src="" alt="Avatar Contraseña Débil" width="300"/> |
+| **Campos Vacíos** | Datos incompletos | Sorprendido mirando formulario vacío | Verificando campos | Formulario vacío, cursor | Formulario flotante, mirada de sorpresa | <img src="" alt="Avatar Campos Vacíos" width="300"/> |
+| **Formato Incorrecto**  | Datos con errores | Confundido mirando pantalla con error | Validación de datos | Correo mal escrito, alerta | Ojos entrecerrados, pantalla con error | <img src="" alt="Avatar Formato Incorrecto" width="300"/> |
+| **Sesión Expirada** | La sesión ha caducado | Cansado mirando reloj | Tiempo agotado | Reloj, símbolo de tiempo | Reloj de arena en pecho | <img src="" alt="Avatar Sesión Expirada" width="300"/> |
+| **Acceso Limitado** | Contenido restringido | Frente a una barrera de acceso | Área restringida | Barrera, candado | Barrera al frente, gesto serio | <img src="" alt="Avatar Acceso Limitado" width="300"/> |
+| **Formulario Enviado con Éxito** | Envío correcto | Feliz con gesto de aprobación | Confirmación | Check, papel enviado | Pulgar arriba, fondo con check | <img src="" alt="Avatar Formulario Enviado con Éxito" width="300"/> |
+| **Cambios Guardados con Éxito** | Cambios guardados | Satisfecho con ícono de "hecho" | Guardando información | Disquete, check | Fondo con disco, mano con check | <img src="" alt="Avatar Guardados con Éxito" width="300"/> |
+| **Acción Completada con Éxito** | Acción completada | Sonriente celebrando | Tarea terminada | Trofeo, marca de éxito | Sonrisa, confeti simbólico | <img src="" alt="Avatar Acción Completada con Éxito" width="300"/> |
+| **Cargando, por favor espere**  | Página en carga | Neutral mirando reloj | Esperando | Círculo de carga, reloj | Fondo con espiral, reloj flotante | <img src="" alt="Avatar Cargando, por favor espere" width="300"/> |
+| **Nueva Actualización Disponible** | Hay una nueva versión | Emocionado con notificación | Anuncio emergente | Notificación, chispa | Burbuja emergente en cabeza | <img src="" alt="Avatar Nueva Actualización Disponible" width="300"/> |
+| **Página en Mantenimiento** | En reparación | Con cartel de "mantenimiento" | Aviso de mantenimiento | Llave inglesa, señal | Cartel al frente, casco técnico | <img src="" alt="Avatar Página en Mantenimiento" width="300"/> |
+| **Tienes Nuevos Mensajes** | Notificación de mensajes | Curioso con sobre o burbuja | Explorando mensajes | Sobre, número | Sobre en mano, expresión curiosa | <img src="" alt="Avatar Tienes Nuevos Mensajes" width="300"/> |
 
 ## Conclusión
 
