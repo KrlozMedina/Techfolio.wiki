@@ -1,104 +1,145 @@
 # 🛡️ Protección de Rutas con Middleware en Next.js
 
+![Protección de Rutas con Middleware](./An_guide_in_Spanish_titled_"🛡️_Protección_de_Rutas.png")
+
 ## 📌 ¿Qué es un Middleware?
 
 El `middleware` en Next.js es una función que se ejecuta **antes de que se renderice una página**. Se utiliza principalmente para:
 
 - Redirigir usuarios según su estado de autenticación.
-- Aplicar validaciones.
+- Validar tokens de sesión.
 - Reescribir rutas.
-- Controlar el acceso a ciertas páginas.
+- Controlar el acceso a ciertas páginas y APIs.
 
 ## 🔐 Casos de uso comunes
 
 - **Redirigir a `/login`** si el usuario intenta acceder a una ruta protegida sin iniciar sesión.
 - **Evitar acceso a `/login`** si el usuario ya ha iniciado sesión.
+- **Proteger rutas API** (`/api/v2/...`) permitiendo solo llamadas con sesión válida.
 - **Gestionar sesiones de forma centralizada**, sin repetir lógica en cada página.
 
-## 🧠 ¿Cómo funciona?
+## 🧠 Cómo funciona
 
-El middleware se define en el archivo `middleware.ts` o `middleware.js` en la carpeta `/src`. Desde ahí, se puede interceptar cualquier ruta y decidir si se permite el acceso o se realiza una redirección.
+1. **Token JWT** guardado en cookie `authToken` segura.
+2. **getSession()** lee y valida el token.
+3. **Middleware** revisa la sesión y decide si permite acceso, redirige o retorna error.
+4. **Backend** valida JWT en rutas protegidas.
 
 ## 🚀 Implementación (App Router)
 
 1. Crear archivo `middleware.ts` en la raíz:
 
-   ```ts
-   import { NextRequest, NextResponse } from 'next/server';
+```ts
+import { NextRequest, NextResponse } from 'next/server';
+import { getSession } from '@/lib/auth/session';
+import { REDIRECT_ROUTES, PROTECTED_ROUTES, PUBLIC_ROUTES } from '@/lib/config';
 
-   export function middleware(request: NextRequest) {
-   const token = request.cookies.get('token')?.value;
-   const pathname = request.nextUrl.pathname;
+export async function middleware(request: NextRequest) {
+  const { pathname, origin } = request.nextUrl;
+  const session = await getSession();
 
-   const isAuth = !!token;
+  const isAuthenticated = Boolean(session);
+  const isProtectedRoute = PROTECTED_ROUTES.some((route) => pathname.startsWith(route));
+  const isPublicRoute = PUBLIC_ROUTES.some((route) => pathname.startsWith(route));
 
-   const protectedRoutes = ['/dashboard', '/admin'];
-   const publicRoutes = ['/login', '/signup'];
+  if (isProtectedRoute && !isAuthenticated) {
+    return NextResponse.redirect(`${origin}${REDIRECT_ROUTES.toLogin}`);
+  }
 
-   const isProtected = protectedRoutes.some((route) => pathname.startsWith(route));
-   const isPublic = publicRoutes.some((route) => pathname.startsWith(route));
+  if (isPublicRoute && isAuthenticated) {
+    return NextResponse.redirect(`${origin}${REDIRECT_ROUTES.toDashboard}`);
+  }
 
-   if (isProtected && !isAuth) {
-      return NextResponse.redirect(new URL('/login', request.url));
-   }
+  if (pathname.startsWith('/api/v2/') && !pathname.startsWith('/api/v2/auth') && request.method !== 'GET') {
+    if (!isAuthenticated) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+  }
 
-   if (isPublic && isAuth) {
-      return NextResponse.redirect(new URL('/dashboard', request.url));
-   }
-
-   return NextResponse.next();
-   }
-   ```
+  return NextResponse.next();
+}
+```
 
 2. Configurar el `matcher` para aplicar el middleware en rutas específicas:
 
-   ```ts
-   export const config = {
-   matcher: [
-      '/dashboard/:path*',
-      '/admin/:path*',
-      '/login',
-      '/signup',
-   ],
-   };
-   ```
+```ts
+export const config = {
+  matcher: [
+    '/blog/:path*',
+    '/clients/:path*',
+    '/contact/:path*',
+    '/dashboard/:path*',
+    '/gallery/:path*',
+    '/login',
+    '/profile/:path*',
+    '/projects/:path*',
+    '/resources/:path*',
+    '/resume/:path*',
+    '/unauthorized',
+    '/api/v2/:path*',
+  ],
+};
+```
 
 > 📌 El `matcher` permite aplicar el middleware solo a las rutas deseadas.
 
-## ⚙️ Diferencias con Pages Router
+## 🗂️ Gestión de sesiones con JWT
 
-| Característica |	App Router (v13+) |	Pages Router (hasta v12) |
-|-----|-----|-----|
-| Middleware |	✅ Totalmente compatible |	✅ Compatible
-| Autenticación recomendada |	Middleware y `server components` |	Middleware + `getServerSideProps` |
-| Enrutamiento |	Basado en carpetas `app/` |	Basado en carpetas `pages/` |
+- `getSession(request: NextRequest)`: obtiene la sesión decodificando el JWT de la cookie `authToken`.
+- `createToken(username: string, isDummy: boolean)`: genera el JWT con `username` e información adicional.
+- `verifyToken(token: string)`: valida el JWT y retorna los datos de sesión.
 
-No hay diferencias técnicas en la **implementación del middleware** entre ambos routers. Sin embargo, en App Router se usa más en conjunto con Server Components y autenticación persistente por cookies o JWT.
+### Ejemplo `session.ts`
 
-## ➕ Cómo proteger rutas adicionales
+```ts
+import { cookies } from 'next/headers';
+import { verifyToken, SessionPayload } from './token';
 
-En el bloque `matcher` puedes agregar más rutas protegidas:
 
-   ```ts
-   export const config = {
-   matcher: [
-      '/dashboard/:path*',
-      '/admin/:path*',
-      '/profile/:path*',
-      '/settings/:path*',
-      '/login',
-      '/signup',
-   ],
-   };
-   ```
+export async function getSession(): Promise<SessionPayload | null> {
+const store = await cookies();
+const token = store.get('authToken')?.value;
+if (!token) return null;
+try {
+return verifyToken(token);
+} catch {
+return null;
+}
+}
+```
 
-También puedes proteger rutas individuales como:
+Ejemplo `token.ts`
 
-   ```ts
-   export const config = {
-   matcher: ['/dashboard', '/profile', '/login'],
-   };
-   ```
+```ts
+import jwt from 'jsonwebtoken';
+import { AUTH_CONFIG, JWT_SECRET } from './config';
+
+
+export interface SessionPayload {
+username: string;
+isDummy: boolean;
+}
+
+
+export function createToken(username: string, isDummy = false): string {
+return jwt.sign({ username, isDummy }, JWT_SECRET, { expiresIn: AUTH_CONFIG.TOKEN_EXPIRATION });
+}
+
+
+export function verifyToken(token: string): SessionPayload {
+try {
+return jwt.verify(token, JWT_SECRET) as SessionPayload;
+} catch (e) {
+throw new Error('Invalid or expired token');
+}
+}
+```
+
+## 🖼️ Diagrama de flujo
+
+<img width="812" height="294" alt="image" src="https://github.com/user-attachments/assets/ee5ad3b1-157f-4f13-85ee-e046121ce7de" />
+
+> El diagrama de flujo en la imagen muestra claramente cómo un usuario inicia sesión, se genera el JWT en la cookie authToken, el middleware valida la sesión y decide si permitir acceso, redirigir o retornar un error 401.
 
 ## ✅ Buenas prácticas
 
@@ -106,3 +147,4 @@ También puedes proteger rutas individuales como:
 - Mantén las rutas protegidas centralizadas en el middleware.
 - Evita lógica redundante en componentes (`useEffect` innecesario).
 - Asegura que tu backend invalide sesiones expiradas.
+- En entornos Edge, usa JWT sin módulos Node.js no soportados como `crypto` nativo.
