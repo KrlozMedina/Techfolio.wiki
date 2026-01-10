@@ -121,14 +121,38 @@ Filtrar, buscar y paginar.
 ### 📌 Endpoint
 
 ```
-GET /api/v2/projects
+GET /api/v2/projects?status=finished&page=1&limit=6
 ```
 
 ### 📌 Ejemplo
 
+```json
+{
+  "query": "next",
+  "total": 2,
+  "results": [
+    {
+      "type": "project",
+      "slug": "portfolio-nextjs",
+      "title": "Portafolio en Next.js",
+      "shortDescription": "Portafolio personal construido con Next.js y TypeScript",
+      "url": "/projects/portfolio-nextjs"
+    },
+    {
+      "type": "technology",
+      "slug": "nextjs",
+      "name": "Next.js",
+      "url": "/technologies/nextjs"
+    }
+  ]
+}
 ```
-/api/v2/projects?status=finished&page=1&limit=6
-```
+
+📌 **Reglas**
+
+* TODO es opcional
+* Viene desde `req.query`
+* Se valida antes de tocar la DB
 
 ---
 
